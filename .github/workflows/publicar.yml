@@ -3,8 +3,8 @@ name: Publicar en Telegram
 on:
   schedule:
     # Cada 15 minutos, de 6:00 a.m. a 6:45 p.m. hora de El Salvador (12:00 a 00:45 UTC)
-    - cron: "*/15 12-23 * * *"
-    - cron: "*/15 0 * * *"
+    - cron: "7,22,37,52 12-23 * * *"
+    - cron: "7,22,37,52 0 * * *"
   workflow_dispatch: {}
 
 permissions:
