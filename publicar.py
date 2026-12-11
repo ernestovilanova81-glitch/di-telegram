@@ -1,5 +1,5 @@
 """Publica el siguiente link de cola.json en el canal de Telegram y avanza posicion.txt."""
-import html, json, os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 # Quita espacios o saltos de línea pegados por accidente en los secretos
 TOKEN = re.sub(r"\s+", "", os.environ["TELEGRAM_TOKEN"])
@@ -14,7 +14,15 @@ it = cola[pos]
 texto = f"<b>{html.escape(it['title'])}</b>\n\n🔗 {it['url']}\n\n#{it['cat']} #ElSalvador"
 datos = urllib.parse.urlencode({"chat_id": CHAT, "text": texto, "parse_mode": "HTML"}).encode()
 url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
-r = json.load(urllib.request.urlopen(url, datos, timeout=30))
+try:
+    r = json.load(urllib.request.urlopen(url, datos, timeout=30))
+except urllib.error.HTTPError as e:
+    detalle = e.read().decode("utf-8", "replace")
+    if e.code in (401, 404):
+        print("El token del bot no es válido. Revisa el secreto TELEGRAM_TOKEN (debe verse como 123456789:ABC...).")
+    elif e.code in (400, 403):
+        print("Telegram rechazó el canal. Revisa TELEGRAM_CHAT y que el bot siga como administrador.")
+    print("Respuesta de Telegram:", e.code, detalle); sys.exit(1)
 if not r.get("ok"):
     print("Error de Telegram:", r); sys.exit(1)
 open("posicion.txt", "w").write(str(pos + 1))
