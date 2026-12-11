@@ -1,0 +1,33 @@
+name: Publicar en Telegram
+
+on:
+  schedule:
+    # Cada 15 minutos, de 6:00 a.m. a 6:45 p.m. hora de El Salvador (12:00 a 00:45 UTC)
+    - cron: "*/15 12-23 * * *"
+    - cron: "*/15 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar siguiente link
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+        run: python3 publicar.py
+      - name: Guardar posición
+        run: |
+          git config user.name "di-telegram-bot"
+          git config user.email "di-telegram-bot@users.noreply.github.com"
+          git add posicion.txt
+          git diff --cached --quiet || (git commit -m "Avanza cola" && git push)
