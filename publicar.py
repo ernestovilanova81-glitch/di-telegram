@@ -3,7 +3,7 @@ import html, json, os, re, sys, urllib.parse, urllib.request
 
 # Quita espacios o saltos de línea pegados por accidente en los secretos
 TOKEN = re.sub(r"\s+", "", os.environ["TELEGRAM_TOKEN"])
-CHAT = re.sub(r"\s+", "", CHAT)
+CHAT = re.sub(r"\s+", "", os.environ["TELEGRAM_CHAT"])
 
 cola = json.load(open("cola.json", encoding="utf-8"))
 pos = int(open("posicion.txt").read().strip() or 0)
