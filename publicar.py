@@ -5,6 +5,12 @@ import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 TOKEN = re.sub(r"\s+", "", os.environ["TELEGRAM_TOKEN"])
 CHAT = re.sub(r"\s+", "", os.environ["TELEGRAM_CHAT"])
 
+# Solo publica de 6:00 a.m. a 6:59 p.m., hora de El Salvador (UTC-6, sin horario de verano)
+from datetime import datetime, timedelta, timezone
+hora_sv = datetime.now(timezone(timedelta(hours=-6))).hour
+if not 6 <= hora_sv <= 18:
+    print(f"Fuera de horario ({hora_sv}:xx en El Salvador): no se publica."); sys.exit(0)
+
 cola = json.load(open("cola.json", encoding="utf-8"))
 pos = int(open("posicion.txt").read().strip() or 0)
 if pos >= len(cola):
