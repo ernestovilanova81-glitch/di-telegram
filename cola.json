@@ -1,102 +1,112 @@
 [
  {
-  "cat": "Social",
-  "title": "Proveedores muestran preocupación por entrega de uniformes",
-  "url": "https://www.laprensagrafica.com/elsalvador/proveedores-muestran-preocupacion-por-entrega-de-uniformes-20261221-0086.html"
+  "cat": "Nacionales",
+  "title": "TSE habilita plataforma para consultar si te toca integrar una JRV en las elecciones 2027",
+  "url": "https://www.laprensagrafica.com/elsalvador/tse-habilita-plataforma-para-consultar-si-te-toca-integrar-una-jrv-en-las-elecciones-2027-20261222-0003.html"
  },
  {
-  "cat": "Social",
-  "title": "Educación suma 40,000 dispositivos electrónicos para paquetes escolares 2027",
-  "url": "https://www.eldiariodehoy.com/noticias/nacionales/educacion-bukele-escuelas-karla-trigueros-2027/104479/2026/"
+  "cat": "Nacionales",
+  "title": "Candidatos a diputados del PCN proponen restituir los 262 municipios y reformar el sistema de pensiones",
+  "url": "https://www.laprensagrafica.com/elsalvador/candidatos-a-diputados-del-pcn-proponen-restituir-los-262-municipios-y-reformar-el-sistema-de-pensiones-20261222-0074.html"
  },
  {
-  "cat": "Social",
-  "title": "Consultas por cáncer caen hasta 50 % en Navidad y arriesgan el pronóstico",
-  "url": "https://www.eldiariodehoy.com/noticias/nacionales/cancer-consultas-navidad-oncologia/104516/2026/"
+  "cat": "Nacionales",
+  "title": "Vientos nortes y temperaturas disminuidas hasta 6°C: así será el ambiente en El Salvador durante festividades de Navidad",
+  "url": "https://www.laprensagrafica.com/elsalvador/vientos-nortes-y-temperaturas-disminuidas-hasta-6c-asi-sera-el-ambiente-en-el-salvador-durante-festividades-de-navidad-20261222-0040.html"
  },
  {
-  "cat": "Social",
-  "title": "El Salvador tendrá una fresca mañana de Navidad, según el MARN",
-  "url": "https://diario.elmundo.sv/nacionales/el-salvador-tendra-una-fresca-manana-de-navidad-segun-el-marn"
+  "cat": "Nacionales",
+  "title": "Tránsito implementa 1,250 controles vehiculares",
+  "url": "https://www.laprensagrafica.com/elsalvador/transito-implementa-1250-controles-vehiculares-20261222-0083.html"
  },
  {
-  "cat": "Social",
-  "title": "Más de mil accidentes de tránsito durante las fiestas de fin de año",
-  "url": "https://ysuca.org.sv/2026/12/mas-de-mil-accidentes-de-transito-durante-las-fiestas-de-fin-de-ano/"
+  "cat": "Nacionales",
+  "title": "Bonificación para tropa Haití supone descuento mayor por rango salarial",
+  "url": "https://www.laprensagrafica.com/elsalvador/soldados-salvadorenos-en-haiti-denuncian-descuentos-en-salarios-20261222-0082.html"
  },
  {
-  "cat": "Social",
-  "title": "Solo el 45% del parque vehicular de motocicletas tiene licencia vigente",
-  "url": "https://diario.elmundo.sv/nacionales/solo-el-45-del-parque-vehicular-de-motocicletas-tiene-licencia-vigente"
+  "cat": "Nacionales",
+  "title": "Denuncian que MINED controla asistencia de los docentes por app",
+  "url": "https://www.laprensagrafica.com/elsalvador/denuncian-que-mined-controla-asistencia-de-los-docentes-por--app-20261222-0078.html"
  },
  {
-  "cat": "Social",
-  "title": "Denuncian despidos de al menos 500 trabajadores en el ISSS",
-  "url": "https://ysuca.org.sv/2026/12/denuncian-despidos-de-al-menos-500-trabajadores-en-el-isss/"
+  "cat": "Nacionales",
+  "title": "Cámara ordena repetir juicio contra exministro de Seguridad, Mauricio Ramírez Landaverde",
+  "url": "https://www.laprensagrafica.com/elsalvador/camara-ordena-repetir-juicio-contra-exministro-de-seguridad-mauricio-ramirez-landaverde-20261222-0052.html"
+ },
+ {
+  "cat": "Economía",
+  "title": "La compañía Chubb anuncia la compra de ASSA Seguros por $1,200 millones",
+  "url": "https://www.laprensagrafica.com/economia/la-compania-chubb-anuncia-la-compra-de-assa-seguros-por-1200-millones-20261222-0057.html"
+ },
+ {
+  "cat": "Economía",
+  "title": "Canasta básica urbana baja tras nueve meses de aumentos",
+  "url": "https://www.laprensagrafica.com/economia/canasta-basica-urbana-se-encarece-mas-de-19-entre-enero-y-noviembre-de-2026-en-el-salvador-20261222-0039.html"
+ },
+ {
+  "cat": "Nacionales",
+  "title": "Multas de hasta $114 y restricciones por no atender llamado a Junta Receptora de Votos",
+  "url": "https://www.eldiariodehoy.com/noticias/nacionales/multas-no-asistir-jrv-restricciones/104661/2026/"
+ },
+ {
+  "cat": "Nacionales",
+  "title": "Educación busca consultora para probar en 75 escuelas ruta de atención a migrantes retornados",
+  "url": "https://www.eldiariodehoy.com/noticias/nacionales/educacion-karla-trigueros-escuelas-el-salvador/104659/2026/"
+ },
+ {
+  "cat": "Nacionales",
+  "title": "¿Cuánto le pagará el TSE a quien salió seleccionado para una Junta Receptora de Votos?",
+  "url": "https://www.eldiariodehoy.com/noticias/nacionales/cuanto-pagara-tse-jrv/104584/2026/"
+ },
+ {
+  "cat": "Economía",
+  "title": "Defensoría recuperó $70 millones por reclamos del sector inmobiliario en 2026",
+  "url": "https://www.eldiariodehoy.com/negocios/defensoria-recupero-70-millones-reclamos-sector-inmobiliario-2026/104674/2026/"
+ },
+ {
+  "cat": "Economía",
+  "title": "Starlink, empresa de Elon Musk, podría ofrecer servicios de telefonía satelital en El Salvador",
+  "url": "https://www.eldiariodehoy.com/negocios/starlink-empresa-de-elon-musk-podria-ofrecer-servicios-de-telefonia-satelital-en-el-salvador/104567/2026/"
+ },
+ {
+  "cat": "Economía",
+  "title": "Precio de canasta alimentaria urbana da respiro tras máximo histórico, pero zona rural sigue al alza",
+  "url": "https://diario.elmundo.sv/economia/precio-de-canasta-alimentaria-urbana-da-respiro-tras-maximo-historico-pero-zona-rural-sigue-al-alza"
+ },
+ {
+  "cat": "Economía",
+  "title": "Aeropuerto de El Salvador alcanza los cinco millones de pasajeros en 2026",
+  "url": "https://diario.elmundo.sv/economia/aeropuerto-de-el-salvador-alcanza-los-cinco-millones-de-pasajeros-en-2026"
+ },
+ {
+  "cat": "Economía",
+  "title": "Estos son los horarios de los bancos durante Navidad y Fin de Año",
+  "url": "https://diario.elmundo.sv/economia/estos-son-los-horarios-de-los-bancos-durante-navidad-y-fin-de-ano"
+ },
+ {
+  "cat": "Economía",
+  "title": "Más de tres millones de personas han visitado la Villa Navideña en San Salvador",
+  "url": "https://diario.elmundo.sv/economia/mas-de-tres-millones-de-personas-han-visitado-la-villa-navidena-en-san-salvador"
  },
  {
   "cat": "Política",
-  "title": "CEPAL estima que El Salvador recibirá más de 20,000 deportados al cierre de 2026",
-  "url": "https://www.laprensagrafica.com/elsalvador/cepal-estima-que-el-salvador-recibira-mas-de-20000-deportados---al-cierre-de-2026-20261221-0103.html"
+  "title": "Más de 80,000 salvadoreños aplicaron a renovación gratuita del DUI, 20 % de quienes podían beneficiarse",
+  "url": "https://diario.elmundo.sv/politica/mas-de-80000-salvadorenos-aplicaron-a-renovacion-gratuita-del-dui-20-de-quienes-podian-beneficiarse"
  },
  {
-  "cat": "Política",
-  "title": "Comisión de Hacienda avala préstamo de $75 millones por fenómeno de El Niño",
-  "url": "https://www.laprensagrafica.com/elsalvador/comision-de-hacienda-avala-prestamo-75-millones-por-el-nino-20261221-0085.html"
+  "cat": "Nacionales",
+  "title": "MARN mantiene pronóstico de vientos nortes para la Nochebuena con ráfagas de hasta 80 km/h en Navidad",
+  "url": "https://diario.elmundo.sv/nacionales/marn-mantiene-pronostico-de-vientos-nortes-para-la-nochebuena-con-rafagas-de-hasta-80-km-h-en-navidad"
  },
  {
-  "cat": "Política",
-  "title": "CEPA pide reforma para agilizar compras y aprobarlas en \"dos semanas\"",
-  "url": "https://www.laprensagrafica.com/elsalvador/cepa-pide-reforma-para-agilizar-compras-y-aprobarlas-en-dos-semanas-20261221-0080.html"
+  "cat": "Nacionales",
+  "title": "Denuncian pérdida del poder adquisitivo, desempleo y encarecimiento de productos básicos al cierre de 2026",
+  "url": "https://ysuca.org.sv/2026/12/denuncian-perdida-del-poder-adquisitivo-desempleo-y-encarecimiento-de-productos-basicos-al-cierre-de-2026/"
  },
  {
-  "cat": "Política",
-  "title": "¿Qué dijo Rafael Aguirre, el candidato presidencial del FMLN, sobre el CECOT?",
-  "url": "https://diario.elmundo.sv/politica/que-dijo-rafael-aguirre-el-candidato-presidencial-del-fmln-sobre-el-cecot"
- },
- {
-  "cat": "Política",
-  "title": "Candidatos a diputados del PCN proponen impuesto a las transnacionales para fondear el sistema de pensiones",
-  "url": "https://diario.elmundo.sv/politica/candidatos-a-diputados-del-pcn-proponen-impuesto-a-las-transnacionales-para-fondear-el-sistema-de-pensiones"
- },
- {
-  "cat": "Política",
-  "title": "En 2026, El Salvador enfrentó un deterioro de la democracia y los derechos humanos: Idhuca",
-  "url": "https://ysuca.org.sv/2026/12/en-2026-el-salvador-enfrento-un-deterioro-de-la-democracia-y-los-derechos-humanos-idhuca/"
- },
- {
-  "cat": "Economía",
-  "title": "CAMPO cree que el déficit de granos básicos superaría los 10 millones de quintales en El Salvador",
-  "url": "https://www.laprensagrafica.com/economia/campo-cree-que-el-deficit-de-granos-basicos-superaria--los-10-millones-de-quintales-en-el-salvador-20261221-0101.html"
- },
- {
-  "cat": "Economía",
-  "title": "Precios de los combustibles registran bajas previo a la Navidad: estas son las referencias",
-  "url": "https://www.laprensagrafica.com/economia/precios-de-los-combustibles-registran-bajas-previo-a-la-navidad-estas-son-las-referencias-20261221-0007.html"
- },
- {
-  "cat": "Economía",
-  "title": "Cinco recomendaciones para aliviar la cuesta de enero y ordenar las finanzas personales",
-  "url": "https://www.eldiariodehoy.com/negocios/cinco-recomendaciones-cuesta-de-enero/104037/2026/"
- },
- {
-  "cat": "Economía",
-  "title": "Salvadoreños necesitan 1.5 salarios mínimos netos para cubrir la Canasta Básica ampliada",
-  "url": "https://www.eldiariodehoy.com/negocios/salvadorenos-necesitan-1-5-salarios-minimos-netos-para-cubrir-la-canasta-basica-ampliada/104277/2026/"
- },
- {
-  "cat": "Economía",
-  "title": "La capacidad instalada de generación eléctrica de El Salvador aumentó en 91 % en una década",
-  "url": "https://diario.elmundo.sv/economia/la-capacidad-instalada-de-generacion-electrica-de-el-salvador-aumento-en-91-en-una-decada"
- },
- {
-  "cat": "Economía",
-  "title": "BID aprueba $40 millones a El Salvador para agilizar trámites y atraer inversiones",
-  "url": "https://diario.elmundo.sv/economia/bid-aprueba-40-millones-a-el-salvador-para-agilizar-tramites-y-atraer-inversiones"
- },
- {
-  "cat": "Economía",
-  "title": "Defensoría del Consumidor recupera más de $81.6 millones en 2026",
-  "url": "https://diario.elmundo.sv/economia/defensoria-del-consumidor-recupera-mas-de-81-6-millones-en-2026"
+  "cat": "Nacionales",
+  "title": "Salvadoreños destinan hasta $127 al mes en servicios de salud que no cubre el sistema público",
+  "url": "https://ysuca.org.sv/2026/12/salvadorenos-destinan-hasta-127-al-mes-en-servicios-de-salud-que-no-cubre-el-sistema-publico/"
  }
 ]
